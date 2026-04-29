@@ -1,0 +1,8 @@
+pandas
+scikit-learn
+shap
+google-generativeai
+PyPDF2
+streamlit
+joblib
+python-dotenv

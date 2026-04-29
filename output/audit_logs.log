@@ -1,0 +1,145 @@
+2026-04-29 00:37:28,446 - [__init__] - Loading pre-trained model from model/enterprise_fraud_model.pkl...
+2026-04-29 00:37:28,538 - [run_enterprise_pipeline] - 
+--- Processing: Claim_POL-156058.pdf ---
+2026-04-29 00:37:28,542 - [process_document] - [RPA SEQUENCE START] Opening document: data/Inbox\Claim_POL-156058.pdf
+2026-04-29 00:37:28,596 - [_mock_crm_database_lookup] -   [RPA] Querying core CRM system for Policy POL-156058...
+2026-04-29 00:37:28,598 - [process_document] -   [RPA] All deterministic checks passed. Structuring payload for AI.
+2026-04-29 00:37:28,649 - [run_enterprise_pipeline] - ML Score: 0.0% | SHAP Driver: Policy_Limit
+2026-04-29 00:37:28,654 - [run_enterprise_pipeline] - Final Decision: Auto-Approve -> Moved to output/Processed_Approved
+2026-04-29 00:37:28,655 - [run_enterprise_pipeline] - 
+--- Processing: Claim_POL-156059.pdf ---
+2026-04-29 00:37:28,655 - [process_document] - [RPA SEQUENCE START] Opening document: data/Inbox\Claim_POL-156059.pdf
+2026-04-29 00:37:28,712 - [_mock_crm_database_lookup] -   [RPA] Querying core CRM system for Policy POL-156059...
+2026-04-29 00:37:28,719 - [process_document] -   [RPA] All deterministic checks passed. Structuring payload for AI.
+2026-04-29 00:37:28,756 - [run_enterprise_pipeline] - ML Score: 50.0% | SHAP Driver: Account_Age_Days
+2026-04-29 00:37:28,758 - [analyze_text] - Calling LLM to verify Machine Learning suspicion against text...
+2026-04-29 00:37:36,006 - [run_enterprise_pipeline] - Final Decision: Investigate -> Moved to output/Processed_Investigate
+2026-04-29 00:37:36,008 - [run_enterprise_pipeline] - 
+--- Processing: Claim_POL-156060.pdf ---
+2026-04-29 00:37:36,008 - [process_document] - [RPA SEQUENCE START] Opening document: data/Inbox\Claim_POL-156060.pdf
+2026-04-29 00:37:36,036 - [_mock_crm_database_lookup] -   [RPA] Querying core CRM system for Policy POL-156060...
+2026-04-29 00:37:36,036 - [process_document] -   [RPA] Business Rule: Claim amount (€1485) exceeds Policy Limit (€1000).
+2026-04-29 00:37:36,038 - [run_enterprise_pipeline] - Final Decision: MANUAL_REVIEW -> Moved to output/Processed_Manual_Review
+2026-04-29 00:37:36,038 - [run_enterprise_pipeline] - 
+--- Processing: Claim_POL-156061.pdf ---
+2026-04-29 00:37:36,038 - [process_document] - [RPA SEQUENCE START] Opening document: data/Inbox\Claim_POL-156061.pdf
+2026-04-29 00:37:36,057 - [_mock_crm_database_lookup] -   [RPA] Querying core CRM system for Policy POL-156061...
+2026-04-29 00:37:36,057 - [process_document] -   [RPA] All deterministic checks passed. Structuring payload for AI.
+2026-04-29 00:37:36,069 - [run_enterprise_pipeline] - ML Score: 100.0% | SHAP Driver: Amount_Limit_Ratio
+2026-04-29 00:37:36,069 - [analyze_text] - Calling LLM to verify Machine Learning suspicion against text...
+2026-04-29 00:37:39,698 - [run_enterprise_pipeline] - Final Decision: Investigate -> Moved to output/Processed_Investigate
+2026-04-29 00:37:39,700 - [run_enterprise_pipeline] - 
+--- Processing: Claim_POL-156062.pdf ---
+2026-04-29 00:37:39,700 - [process_document] - [RPA SEQUENCE START] Opening document: data/Inbox\Claim_POL-156062.pdf
+2026-04-29 00:37:39,720 - [_mock_crm_database_lookup] -   [RPA] Querying core CRM system for Policy POL-156062...
+2026-04-29 00:37:39,721 - [process_document] -   [RPA] Business Rule: Account POL-156062 is frozen in CRM. Auto-Rejecting.
+2026-04-29 00:37:39,725 - [run_enterprise_pipeline] - Final Decision: REJECTED -> Moved to output/Processed_Manual_Review
+2026-04-29 00:37:39,728 - [run_enterprise_pipeline] - 
+--- Processing: Claim_POL-156063.pdf ---
+2026-04-29 00:37:39,729 - [process_document] - [RPA SEQUENCE START] Opening document: data/Inbox\Claim_POL-156063.pdf
+2026-04-29 00:37:39,746 - [_mock_crm_database_lookup] -   [RPA] Querying core CRM system for Policy POL-156063...
+2026-04-29 00:37:39,746 - [process_document] -   [RPA] All deterministic checks passed. Structuring payload for AI.
+2026-04-29 00:37:39,757 - [run_enterprise_pipeline] - ML Score: 50.0% | SHAP Driver: Account_Age_Days
+2026-04-29 00:37:39,757 - [analyze_text] - Calling LLM to verify Machine Learning suspicion against text...
+2026-04-29 00:37:39,846 - [analyze_text] - Agentic API Failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 20.934657483s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 20
+}
+]
+2026-04-29 00:37:39,848 - [run_enterprise_pipeline] - Final Decision: Manual Review -> Moved to output/Processed_Manual_Review
+2026-04-29 00:37:39,849 - [run_enterprise_pipeline] - 
+--- Processing: Claim_POL-156064.pdf ---
+2026-04-29 00:37:39,850 - [process_document] - [RPA SEQUENCE START] Opening document: data/Inbox\Claim_POL-156064.pdf
+2026-04-29 00:37:39,868 - [_mock_crm_database_lookup] -   [RPA] Querying core CRM system for Policy POL-156064...
+2026-04-29 00:37:39,868 - [process_document] -   [RPA] All deterministic checks passed. Structuring payload for AI.
+2026-04-29 00:37:39,882 - [run_enterprise_pipeline] - ML Score: 49.0% | SHAP Driver: Account_Age_Days
+2026-04-29 00:37:39,882 - [analyze_text] - Calling LLM to verify Machine Learning suspicion against text...
+2026-04-29 00:37:39,964 - [analyze_text] - Agentic API Failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 20.811493381s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 20
+}
+]
+2026-04-29 00:37:39,966 - [run_enterprise_pipeline] - Final Decision: Manual Review -> Moved to output/Processed_Manual_Review
+2026-04-29 00:37:39,967 - [run_enterprise_pipeline] - 
+--- Processing: Claim_POL-156065.pdf ---
+2026-04-29 00:37:39,968 - [process_document] - [RPA SEQUENCE START] Opening document: data/Inbox\Claim_POL-156065.pdf
+2026-04-29 00:37:39,979 - [_mock_crm_database_lookup] -   [RPA] Querying core CRM system for Policy POL-156065...
+2026-04-29 00:37:39,980 - [process_document] -   [RPA] All deterministic checks passed. Structuring payload for AI.
+2026-04-29 00:37:39,988 - [run_enterprise_pipeline] - ML Score: 0.0% | SHAP Driver: Policy_Limit
+2026-04-29 00:37:39,990 - [run_enterprise_pipeline] - Final Decision: Auto-Approve -> Moved to output/Processed_Approved
+2026-04-29 00:37:39,991 - [run_enterprise_pipeline] - 
+--- Processing: Claim_POL-156066.pdf ---
+2026-04-29 00:37:39,992 - [process_document] - [RPA SEQUENCE START] Opening document: data/Inbox\Claim_POL-156066.pdf
+2026-04-29 00:37:40,004 - [_mock_crm_database_lookup] -   [RPA] Querying core CRM system for Policy POL-156066...
+2026-04-29 00:37:40,004 - [process_document] -   [RPA] Business Rule: Claim amount (€1493) exceeds Policy Limit (€1000).
+2026-04-29 00:37:40,005 - [run_enterprise_pipeline] - Final Decision: MANUAL_REVIEW -> Moved to output/Processed_Manual_Review
+2026-04-29 00:37:40,006 - [run_enterprise_pipeline] - 
+--- Processing: Claim_POL-156067.pdf ---
+2026-04-29 00:37:40,006 - [process_document] - [RPA SEQUENCE START] Opening document: data/Inbox\Claim_POL-156067.pdf
+2026-04-29 00:37:40,017 - [_mock_crm_database_lookup] -   [RPA] Querying core CRM system for Policy POL-156067...
+2026-04-29 00:37:40,017 - [process_document] -   [RPA] All deterministic checks passed. Structuring payload for AI.
+2026-04-29 00:37:40,026 - [run_enterprise_pipeline] - ML Score: 50.0% | SHAP Driver: Account_Age_Days
+2026-04-29 00:37:40,026 - [analyze_text] - Calling LLM to verify Machine Learning suspicion against text...
+2026-04-29 00:37:40,103 - [analyze_text] - Agentic API Failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 20.664436703s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 20
+}
+]
+2026-04-29 00:37:40,105 - [run_enterprise_pipeline] - Final Decision: Manual Review -> Moved to output/Processed_Manual_Review
+2026-04-29 00:37:40,108 - [run_enterprise_pipeline] - 
+Transaction log updated: output/audit_report.csv
+2026-04-29 00:37:40,111 - [run_enterprise_pipeline] - === PIPELINE EXECUTION COMPLETE ===

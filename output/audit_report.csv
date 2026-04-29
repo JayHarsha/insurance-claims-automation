@@ -1,0 +1,11 @@
+Timestamp,Filename,Policy_ID,Final_Decision,ML_Risk_Score,SHAP_Algorithmic_Explanation,Agentic_NLP_Explanation
+2026-04-29 00:37:28,Claim_POL-156058.pdf,POL-156058,Auto-Approve,0.0%,SHAP determined 'Policy_Limit' was the primary numerical driver.,N/A (Bypassed or Blocked)
+2026-04-29 00:37:36,Claim_POL-156059.pdf,POL-156059,Investigate,50.0%,SHAP determined 'Account_Age_Days' was the primary numerical driver.,"The claim details involving untraceable cash stolen, combined with the ML model's 50% fraud probability driven by 'Account_Age_Days', present a high-risk scenario that warrants further investigation."
+2026-04-29 00:37:36,Claim_POL-156060.pdf,N/A,MANUAL_REVIEW,N/A,N/A,N/A (Bypassed or Blocked)
+2026-04-29 00:37:39,Claim_POL-156061.pdf,POL-156061,Investigate,100.0%,SHAP determined 'Amount_Limit_Ratio' was the primary numerical driver.,"The extremely vague incident description, indicating a complete lack of detail regarding the loss, strongly corroborates the machine's 100% fraud probability driven by the suspicious 'Amount_Limit_Ratio'."
+2026-04-29 00:37:39,Claim_POL-156062.pdf,N/A,REJECTED,N/A,N/A,N/A (Bypassed or Blocked)
+2026-04-29 00:37:39,Claim_POL-156063.pdf,POL-156063,Manual Review,50.0%,SHAP determined 'Account_Age_Days' was the primary numerical driver.,Agentic Analysis Failed. Routed to human.
+2026-04-29 00:37:39,Claim_POL-156064.pdf,POL-156064,Manual Review,49.0%,SHAP determined 'Account_Age_Days' was the primary numerical driver.,Agentic Analysis Failed. Routed to human.
+2026-04-29 00:37:39,Claim_POL-156065.pdf,POL-156065,Auto-Approve,0.0%,SHAP determined 'Policy_Limit' was the primary numerical driver.,N/A (Bypassed or Blocked)
+2026-04-29 00:37:40,Claim_POL-156066.pdf,N/A,MANUAL_REVIEW,N/A,N/A,N/A (Bypassed or Blocked)
+2026-04-29 00:37:40,Claim_POL-156067.pdf,POL-156067,Manual Review,50.0%,SHAP determined 'Account_Age_Days' was the primary numerical driver.,Agentic Analysis Failed. Routed to human.
